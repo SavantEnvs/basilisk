@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_orbital_motion
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_orbital_motion/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_orbital_motion
+    libfuzzer: true
+    timeout: 5

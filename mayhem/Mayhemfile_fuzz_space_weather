@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_space_weather
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_space_weather/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_space_weather
+    libfuzzer: true
+    timeout: 5
