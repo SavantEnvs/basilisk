@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_spice_kernel
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_spice_kernel/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_spice_kernel
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_bspline_geodetic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bspline_geodetic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bspline_geodetic
+    libfuzzer: true
+    timeout: 5

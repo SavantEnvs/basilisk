@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_attitude_linalg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_attitude_linalg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_attitude_linalg
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+KPL/PCK
+
+\begindata
+BODY399_RADII = ( 6378.1366 6378.1366 6356.7519 )
+BODY399_GM    = ( 398600.435436 )
+\begintext

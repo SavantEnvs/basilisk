@@ -1,0 +1,9 @@
+project: savantenvs/basilisk
+target: fuzz_link_budget_tables
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_link_budget_tables/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_link_budget_tables
+    libfuzzer: true
+    timeout: 5
